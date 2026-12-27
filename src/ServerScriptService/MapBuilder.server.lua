@@ -3,6 +3,7 @@ local GameState = require(script.Parent:WaitForChild("GameState"))
 local Config = GameState.Config
 
 local Workspace = game:GetService("Workspace")
+assert(Workspace, "Black Tide : Workspace introuvable dans la place")
 
 local function newPart(name, size, position, color, parent, collide)
 	local p = Instance.new("Part")

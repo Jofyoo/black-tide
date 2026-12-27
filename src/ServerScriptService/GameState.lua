@@ -516,4 +516,5 @@ game:BindToClose(function()
 	end
 end)
 
+print("Black Tide : GameState charge.")
 return GameState

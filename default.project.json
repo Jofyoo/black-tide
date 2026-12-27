@@ -2,6 +2,9 @@
 	"name": "black-tide",
 	"tree": {
 		"$className": "DataModel",
+		"Workspace": {
+			"$className": "Workspace"
+		},
 		"ServerScriptService": {
 			"$path": "src/ServerScriptService"
 		},

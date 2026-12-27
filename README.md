@@ -47,10 +47,10 @@ Crée une place vide, puis recrée les instances suivantes en copiant le code de
 | `src/ServerScriptService/Weather.server.lua` | Script `Weather` | ServerScriptService |
 | `src/ServerScriptService/Loot.server.lua` | Script `Loot` | ServerScriptService |
 | `src/ServerScriptService/Combat.server.lua` | Script `Combat` | ServerScriptService |
-| `src/StarterGui/HUD.local.lua` | LocalScript `HUD` | StarterGui |
-| `src/StarterPlayerScripts/BoatControls.local.lua` | LocalScript `BoatControls` | StarterPlayer > StarterPlayerScripts |
+| `src/StarterGui/HUD.client.lua` | LocalScript `HUD` | StarterGui |
+| `src/StarterPlayerScripts/BoatControls.client.lua` | LocalScript `BoatControls` | StarterPlayer > StarterPlayerScripts |
 
-Convention de nommage : `.server.lua` = Script serveur, `.local.lua` = LocalScript, sinon ModuleScript.
+Convention de nommage : `.server.lua` = Script serveur, `.client.lua` = LocalScript, sinon ModuleScript.
 
 Les RemoteEvents (`ReplicatedStorage.Remotes`) et valeurs (`ReplicatedStorage.Values`) sont créés automatiquement au démarrage du serveur.
 
