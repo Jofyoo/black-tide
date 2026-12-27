@@ -61,7 +61,7 @@ local world = { DigSpots = {}, Islands = {} }
 
 -- Ocean (non collision : un joueur qui tombe a la mer est respawne au port).
 local ocean = newPart("Ocean", Vector3.new(4000, 10, 4000), Vector3.new(0, -5, 0), Color3.fromRGB(30, 90, 160), Workspace, false)
-ocean.Material = Enum.Material.Water
+ocean.Material = Enum.Material.Slate
 
 -- Port
 newPart("Quai", Vector3.new(60, 4, 20), Vector3.new(0, 2, 0), Color3.fromRGB(150, 110, 70), Workspace, true)
